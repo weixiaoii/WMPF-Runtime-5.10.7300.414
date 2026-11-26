@@ -1,0 +1,54 @@
+<file_component checkvalue="DD6D4C9C21811B593356869C8839C3C0" signature="MGUCMQC5qMP7DJQxBToE+X3WEMPRhzQ9RdbR9ebHYpn0V0TO/TPvgrtK8kLbxw4BTJmOqXkCMCoJhQm/9xKW6au+JQhL13/fi4/SJ+gUpA3yOsUbA8jlBWTmhLwrURWxPoh7PuIkEQ==">
+	<filters>
+		<filter appClientId="UniWeChatWin" appClientVerMin="0xF2540001" sdkMin="240401" runtimeAbis="x64" deviceAbis="x64" version="20121" /> 
+	</filters>
+	<depsPlugin name="XEditor" pluginMin="21000" />
+	<subPlugins>
+		<subPlugin name="WMPFDrm" pluginMin="1002" />
+		<subPlugin name="XFilesOfficeReader" pluginMin="6000" />
+		<subPlugin name="PcYybSdk" pluginMin="3000" />
+	</subPlugins>
+	<file md5="1867e68cc732332bb4bd21e165206b2e" length="3192872">host\wmpf_host_export.dll</file>
+	<file md5="3a4408586e34f30ffff4b726db6b77e2" length="3755048">host\wmpf_host_export_x64.dll</file>
+	<file md5="b92f34a59c1181eae339b7cbf0b0d164" length="7770232">runtime\AndrowsInstaller.exe</file>
+	<file md5="37b369367f1fca84f66846c6a456d156" length="192176">runtime\ComponentVerification.dll</file>
+	<file md5="0c7bd99950aec2482b2a62e9ed89ec31" length="1158704">runtime\ConfSdk.dll</file>
+	<file md5="554f4a30bc6ee8acf2c92b42716968ec" length="4741568">runtime\d3dcompiler_47.dll</file>
+	<file md5="30c57de0a38cc2e474f95f851118315d" length="25782320">runtime\dxcompiler.dll</file>
+	<file md5="922e2b38446f93b912153c4ade71ef43" length="1519216">runtime\dxil.dll</file>
+	<file md5="83a11439eb6f3fcd379a1efc72530541" length="622712">runtime\env_detect.exe</file>
+	<file md5="435b8b58d35db28ac0d975895b8298b7" length="2969136">runtime\ffmpeg.dll</file>
+	<file md5="ca1527966227bd4fcf13a95de60d4769" length="210967088">runtime\flue.dll</file>
+	<file md5="08096770ed3f7020e3214762629daee9" length="10464144">runtime\icudtl.dat</file>
+	<file md5="27030f099e816cb97da3b4731e6ed039" length="11089016">runtime\ilink2.dll</file>
+	<file md5="0e0cd71aff84ab3ef31a411a583c2906" length="233080">runtime\ilink_wrapper.dll</file>
+	<file md5="2f117fb552f39245fd616903d7b91f70" length="1450320">runtime\libamssdk.dll</file>
+	<file md5="f6d38d46eea9cc880dd99f467c27d3ae" length="500784">runtime\libEGL.dll</file>
+	<file md5="e35736013849715cf430b80f5c0332c6" length="7977008">runtime\libGLESv2.dll</file>
+	<file md5="8c0a43b38a647975c07a1df72f811d4c" length="16258144">runtime\liteav.dll</file>
+	<file md5="278261c99757f84278d16f1c83137162" length="2883240">runtime\liteav_nonlinear_extension.dll</file>
+	<file md5="0a7dedb91a42bf81a00ccbe57ec69230" length="192168">runtime\liteav_screen.dll</file>
+	<file md5="a00307b7552866c5eb574001bfd30da2" length="2769968">runtime\MSPSDK.dll</file>
+	<file md5="2aecac0c37011df39b85107020959456" length="1559672">runtime\owl.dll</file>
+	<file md5="d3031faa05d11e13b1f1478a1ddc94d0" length="6111352">runtime\pcyyb_sdk_dll.dll</file>
+	<file md5="09da395dabdeb862d4d754b968e4df4d" length="834728">runtime\qimei.dll</file>
+	<file md5="123152dd723445965dfba9c5f962ef33" length="320614">runtime\snapshot_blob.bin</file>
+	<file md5="4691ec138cf824fea54e78a72e27afb7" length="6838880">runtime\txffmpeg.dll</file>
+	<file md5="b82592ef3c86a73360f53e91a3e1499d" length="138848">runtime\txsoundtouch.dll</file>
+	<file md5="80ad3d8c469df22b3d35d4da8004cbe2" length="694621">runtime\v8_context_snapshot.bin</file>
+	<file md5="570f030bdf5251e4ea7ece51411152ed" length="5330472">runtime\vk_swiftshader.dll</file>
+	<file md5="8642dd3a87e2de6e991fae08458e302b" length="106">runtime\vk_swiftshader_icd.json</file>
+	<file md5="20a1c6fd5819eaf0ab3d7a4f40a2188a" length="19370032">runtime\VoipEngine.dll</file>
+	<file md5="d57257f04b00ca4ecfb8ebdf0673ed0c" length="889896">runtime\vulkan-1.dll</file>
+	<file md5="1f1873e28e93e6b3363ed7c4fac748a2" length="1807912">runtime\WeChatAppEx.exe</file>
+	<file md5="74725231a7d60ab6edd16e4c740bd25a" length="354615">runtime\wmpf_100_percent.pak</file>
+	<file md5="59c6f7df79abba12586e290f652872e6" length="604555">runtime\wmpf_200_percent.pak</file>
+	<file md5="57768ae068a917f6d8910b9e6a784002" length="27545697">runtime\wmpf_resources.pak</file>
+	<file md5="91f4d00a26ce72b2ab8887c61a068cce" length="2795056">runtime\WxgameDaemon.exe</file>
+	<file md5="3fe02d2acbf8751c9bd39837935ed54e" length="3955240">runtime\wxgame_client.dll</file>
+	<file md5="4cfdfd9c1ff82af8b9ca08ce5c63f9df" length="6351016">runtime\XNet.dll</file>
+	<file md5="460190590c3e1864f12acdd5f7db84c8" length="1283624">runtime\xweb_elf.dll</file>
+	<file md5="eb62c67543b9b30ae260448ac56383a5" length="227914">runtime\locales\en-US.pak</file>
+	<file md5="dfcd1da523eb7584b7e8f20ff90901b9" length="228179">runtime\locales\zh-CN.pak</file>
+	<file md5="3dd0f3e4624fc4dd1d5e61234843fbbe" length="228871">runtime\locales\zh-TW.pak</file>
+</file_component>
